@@ -1,0 +1,10 @@
+__pycache__/
+*.pkl
+*.joblib
+*.h5
+*.csv
+*.zip
+*.exe
+*.log
+.env
+.ipynb_checkpoints/
